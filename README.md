@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media-generation-professional-wide-github-profi-0-51d4c266-61ea-4844-ab53-827e6f1b80e9.webp" alt="Muhammad Awais — Software Engineer" width="100%" />
+  <img src="media-generation-fix-text-webtoolshub-dev-to-we-0-0644035b-cb5e-4dea-ae76-26f56d6699d6.webp" alt="Muhammad Awais — Software Engineer" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Muhammad Awais 👋</h1>
@@ -32,7 +32,7 @@
 **26 free calculators** for concrete, deck, fence, flooring, tile, drywall, roofing, and more — with instant material quantities, waste allowance, editable prices, and cost estimates in US & metric units.
 
 - 📤 **Shareable estimates** — send an estimate to a client or crew with one link
-- 💼 **GoBuildCalc Pro** for contractors — clients & projects, material lists, PDF estimates, invoices, and a personal price book
+- 💼 **GoBuildCalc Pro** for contractors — clients & projects, material lists, PDF estimates, invoices, and a personal price book ($9/month or $79/year)
 - 👉 [Try the calculators](https://gobuildcalc.com/tools) · [GitHub repo](https://github.com/awais-1066/gobuildcalc)
 
 ### 🛠️ [WebToolsHub](https://webtoolshub.online) — Free Online Tools
